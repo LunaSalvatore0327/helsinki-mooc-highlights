@@ -1,16 +1,16 @@
 # helsinki-mooc-highlights
 
-Curated programming highlights from 20 ECTS of Computer Science coursework at the University of Helsinki Open University, selected to showcase clean code structure, text processing, recursion, and property-based testing.
+Curated programming highlights from Computer Science coursework at the University of Helsinki Open University (15 ECTS completed; 5 ECTS in progress), selected to showcase clean code structure, text processing, recursion, and property-based testing.
 
 > **Academic Integrity Note:** In accordance with University of Helsinki MOOC guidelines, full exercise sets and complete course solutions are intentionally not published. This repository contains only a small selection of representative intermediate exercises, refactored with explanatory comments and testing notes.
 
-## Coursework Completed (20 ECTS)
+## Coursework Overview (15 ECTS Completed, 5 ECTS In Progress)
 
-| Course | Provider | Credits | Key Topics |
-|---|---|---:|---|
-| Introduction to Programming (BSCS1001) | [University of Helsinki Python MOOC](https://programming-26.mooc.fi/) | 5 ECTS | Control flow, data structures, file I/O, debugging |
-| Advanced Course in Programming (BSCS1002) | [University of Helsinki Python MOOC](https://programming-26.mooc.fi/) | 5 ECTS | OOP, recursion, comprehensions, regex, generators |
-| Functional Programming I & II | [University of Helsinki Haskell MOOC](https://haskell.mooc.fi/) | 5 + 5 ECTS | Algebraic data types, higher-order functions, monads, QuickCheck |
+| Course | Provider | Credits | Status | Key Topics |
+|---|---|---:|---|---|
+| Introduction to Programming (BSCS1001) | [University of Helsinki Python MOOC](https://programming-26.mooc.fi/) | 5 ECTS | Completed | Control flow, data structures, file I/O, debugging |
+| Advanced Course in Programming (BSCS1002) | [University of Helsinki Python MOOC](https://programming-26.mooc.fi/) | 5 ECTS | In progress (exam: Dec 2026) | OOP, recursion, comprehensions, regex, generators |
+| Functional Programming I & II | [University of Helsinki Haskell MOOC](https://haskell.mooc.fi/) | 5 + 5 ECTS | Completed | Algebraic data types, higher-order functions, monads, QuickCheck |
 
 ## Repository Structure
 
