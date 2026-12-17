@@ -1,25 +1,28 @@
-# helsinki-mooc-highlights
+# University of Helsinki MOOC Highlights
 
-Curated programming highlights from Computer Science coursework at the University of Helsinki Open University (15 ECTS awarded; 5 ECTS in progress), selected to showcase clean code structure, text processing, recursion, and property-based testing.
+Selected programming exercises from the University of Helsinki’s open online courses (MOOC) in Python and Haskell (2026). To respect academic integrity, this repository includes only a curated sample of exercises rather than complete course solutions.
 
-> **Academic Integrity Note:** In accordance with University of Helsinki MOOC guidelines, full exercise sets and complete course solutions are intentionally not published. This repository contains only a small selection of representative intermediate exercises, refactored with explanatory comments and testing notes.
+## Coursework Summary
 
-## Coursework Overview (15 ECTS Awarded, 5 ECTS In Progress)
+| Course | Language | Credits | Status | Grade |
+| :--- | :--- | :---: | :--- | :---: |
+| Introduction to Programming | Python | 5 ECTS | Completed | 5/5 |
+| Advanced Course in Programming | Python | 5 ECTS | Coursework and final exam completed (grade and credit registration pending) | Pending |
+| Functional Programming I | Haskell | 5 ECTS | Completed | 5/5 |
+| Functional Programming II | Haskell | 5 ECTS | Completed | 5/5 |
 
-| Course | Provider | Credits | Status | Key Topics |
-|---|---|---:|---|---|
-| Introduction to Programming (BSCS1001) | [University of Helsinki Python MOOC](https://programming-26.mooc.fi/) | 5 ECTS | Completed (5/5) | Control flow, data structures, file I/O, debugging |
-| Advanced Course in Programming (BSCS1002) | [University of Helsinki Python MOOC](https://programming-26.mooc.fi/) | 5 ECTS | In progress (exam: 15 Dec 2026) | OOP, recursion, comprehensions, regex, generators |
-| Functional Programming I & II | [University of Helsinki Haskell MOOC](https://haskell.mooc.fi/) | 5 + 5 ECTS | Completed (5/5 in both) | Algebraic data types, higher-order functions, monads, QuickCheck |
+**Total:** 15 ECTS awarded (5/5 in all three completed courses); 5 ECTS pending.
 
-## Repository Structure
+## Included Highlights
 
-```text
-helsinki-mooc-highlights/
-├── python/
-│   ├── balance_brackets.py      # Recursive bracket-matching validator
-│   ├── most_common_words.py     # Text preprocessing & word-frequency counter
-│   └── spellchecker.py          # Approximate string matching with difflib
-├── haskell/
-│   └── char_freq_quickcheck.hs  # Lecture 16 QuickCheck property tests for character frequency
-└── README.md
+### Python (`python/`)
+* **`spellchecker.py`**: Reads a vocabulary file, matches words case-insensitively, flags unknown words and suggests close alternatives using `difflib`.
+* **`most_common_words.py`**: Reads text files, normalises punctuation and computes word-frequency counts above a specified threshold.
+* **`balance_brackets.py`**: Validates nested bracket matching using stack-like string and delimiter checks.
+
+### Haskell (`haskell/`)
+* **Lecture 16 — QuickCheck Property-Based Testing (Character Frequency)**: Defines QuickCheck properties for character-frequency counters, checking total counts, frequency positivity, alphabetic-character totals and output ordering.
+
+## Notes
+* Course descriptions and syllabi are published by the Department of Computer Science, University of Helsinki.
+* Related project: [`zh-en-mt-eval-mini`](https://github.com/LunaSalvatore0327/zh-en-mt-eval-mini) — sentence- and corpus-level BLEU/chrF evaluation for 13 constructed Chinese-to-English diagnostic examples using Python and `sacrebleu`.
